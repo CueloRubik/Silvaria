@@ -30,7 +30,7 @@ case 'bush':for(let j=0;j<5;j++){let a=j*2.4;part(g,sphere,0x477544,Math.cos(a)*
 case 'rock':case 'clay':for(let j=0;j<5;j++)n.items.push(part(g,rockGeo,kind==='rock'?(j%2?0x8b9291:0x777e7b):0x9b6850,(j%3-1)*.36,.12+(j%2)*.12,Math.floor(j/3)*.35,.3,.23,.3,.2,j*.8,.1));break;
 case 'reeds':for(let j=0;j<10;j++){let a=j*2.4;let x=Math.cos(a)*.3,z=Math.sin(a)*.3;n.items.push(part(g,cyl,0x93a454,x,.42,z,.025,.85,.025,0,0,(j-5)*.035));part(g,sphere,0x9d794a,x,.85,z,.045,.14,.045)}break;
 case 'mushroom':case 'flowers':for(let j=0;j<4;j++){let x=(j%2-.5)*.4,z=(Math.floor(j/2)-.5)*.4;const h=kind==='flowers'?.35:.17;part(g,cyl,kind==='flowers'?0x59814e:0xd8c5a0,x,h/2,z,.025,h,.025);if(kind==='flowers'){for(let k=0;k<5;k++){let a=k*1.256;n.items.push(part(g,sphere,0xe3b0b7,x+Math.cos(a)*.06,h,z+Math.sin(a)*.06,.065,.035,.065))}part(g,sphere,0xf0cb6a,x,h+.025,z,.045,.045,.045)}else n.items.push(part(g,sphere,0xa8794e,x,h,z,.13,.075,.13))}break}
-}nodes.push(n);if(n.radius>.4)roots.push(n);return n}
+nodes.push(n);if(n.radius>.4)roots.push(n);return n}
 const kinds=['tree','pine','bush','rock','mushroom','flowers','reeds','clay'];
 add('tree',0,1);add('bush',3,2);add('rock',-3,2);add('flowers',-2,7);add('pine',5,-1);add('mushroom',-5,0);
 for(let i=0;i<58;i++){const k=kinds[i%8];let z=(rnd()-.5)*93,x=(rnd()-.5)*96;if(k==='reeds'||k==='clay')x=river(z)+(rnd()>.5?1:-1)*(2.9+rnd()*.7);else if(Math.abs(x-river(z))<5)x-=7;if(Math.hypot(x,z)<7)x+=9;add(k,x,z)}
