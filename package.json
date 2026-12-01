@@ -1,0 +1,52 @@
+{
+  "name": "silvaria",
+  "version": "0.1.2-alpha.linux.1",
+  "private": true,
+  "type": "module",
+  "description": "Silvaria — sandbox de exploración en 3D, Alfa 0.1.2 para Linux",
+  "author": "Silvaria",
+  "homepage": "https://github.com/CueloRubik/Silvaria",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "dev:web": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "build:linux": "electron-builder --linux deb --publish never",
+    "build:linux:x64": "electron-builder --linux deb --x64 --publish never",
+    "build:linux:arm64": "electron-builder --linux deb --arm64 --publish never"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "productName": "Silvaria",
+  "main": "desktop/main.cjs",
+  "devDependencies": {
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.silvaria.game",
+    "asar": true,
+    "files": [
+      "desktop/**/*",
+      "src/**/*",
+      "assets/**/*",
+      "index.html",
+      "package.json",
+      "CHANGELOG.md",
+      "VERSIONS.json"
+    ],
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "executableName": "silvaria",
+      "category": "Game",
+      "artifactName": "silvaria-0.1.2-alpha-linux-${arch}.${ext}"
+    },
+    "deb": {
+      "maintainer": "Silvaria <silvaria@localhost>",
+      "packageCategory": "games"
+    }
+  }
+}
