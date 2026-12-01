@@ -1,0 +1,19 @@
+{
+  "name": "silvaria-alpha-preview",
+  "version": "0.1.2-alpha.1",
+  "private": true,
+  "description": "Prototipo independiente de recolección y personaje",
+  "main": "main.cjs",
+  "scripts": {
+    "build": "esbuild src/game.mjs --bundle --format=iife --outfile=dist/game.js",
+    "start": "npm run build && electron .",
+    "test": "node --test tests/core.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "electron": "28.3.3",
+    "esbuild": "0.21.5"
+  }
+}
