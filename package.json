@@ -1,9 +1,9 @@
 {
   "name": "silvaria",
-  "version": "0.1.2-alpha.linux.1",
+  "version": "0.1.3-alpha.linux.1",
   "private": true,
   "type": "module",
-  "description": "Silvaria — sandbox de exploración en 3D, Alfa 0.1.2 para Linux",
+  "description": "Silvaria — Dos manos, Alfa 0.1.3 para Linux",
   "author": "Silvaria",
   "homepage": "https://github.com/CueloRubik/Silvaria",
   "scripts": {
@@ -42,7 +42,7 @@
       ],
       "executableName": "silvaria",
       "category": "Game",
-      "artifactName": "silvaria-0.1.2-alpha-linux-${arch}.${ext}"
+      "artifactName": "silvaria-0.1.3-alpha-linux-${arch}.${ext}"
     },
     "deb": {
       "maintainer": "Silvaria <silvaria@localhost>",
