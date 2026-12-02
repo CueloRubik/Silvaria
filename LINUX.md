@@ -1,15 +1,9 @@
-# Alfa 0.1.3 — Dos manos
+# Alfa 0.1.4 — Atlas del bosque
 
-Rama de registro para Ubuntu 24.04, derivada del registro Linux 0.1.2. El proyecto completo se construyó localmente a partir del ZIP original 0.1.2 Linux.
+Registro de la nueva dirección del juego: exploración naturalista, cuaderno, mapa revelable, recuperación de parcelas, cuatro etapas del refugio, fauna diurna/nocturna y clima dinámico.
 
-## Cambios
-- Dos manos, sin mochila ni fabricación por contadores.
-- Objetos persistentes, caída por gravedad, rebote y recogida.
-- Ensamblaje virtual por encajes, separación, variantes de herramientas, desgaste y acciones condicionadas al objeto equipado.
-- WASD, carrera, primera/tercera persona, acciones animadas y HUD con miniaturas de los modelos.
-- Guardado independiente del de la 0.1.2.
-- Cinco nuevos modelos GLB/MESH y trece miniaturas de objetos.
-- 32 pruebas de lógica ejecutadas con éxito; ejecución gráfica y empaquetado DEB sin verificar.
+El ZIP de Alfa 0.1.3 fue comparado byte por byte con su instantánea Git local (122 archivos, ninguna diferencia). Commit original del bundle: 453684c6ff80ae44299dd07c74ab37d783df0e67.
 
-## Estado real de publicación
-GitHub contiene este registro y la configuración de empaquetado, no todavía el código completo ni los recursos binarios. El bundle local contiene el historial completo de las versiones 0.1.0, 0.1.1, 0.1.2 y 0.1.3 (incluido Linux 0.1.2). El script de publicación suministrado transfiere las referencias y los archivos sin forzar ramas existentes. No se debe confundir este registro con una distribución jugable.
+La nueva versión se basa en ese commit. Commit de código y recursos completo del bundle: a1b5b6fb1c8c9cf28efb28a241857932230df291. 42 pruebas automatizadas superadas, sintaxis comprobada; ejecución gráfica no verificada por bloqueo de localhost en el entorno de pruebas.
+
+**Publicación:** esta rama contiene el registro y la configuración, no la distribución completa. El bundle Silvaria-Historial-Linux-0.1.4.bundle y su script de publicación contienen todas las referencias y recursos. No se ha transferido el bundle al remoto. La rama linux/alpha-0.1.3 permanece intacta.
